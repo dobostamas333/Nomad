@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-16T12:41:41.448Z",
+ "generatedAt": "2026-11-23T14:32:47.823Z",
  "sources": {
   "wikidata": {
    "name": "Wikidata / Wikipedia",
@@ -97,8 +97,8 @@
    },
    "stats": {
     "population": {
-     "value": 11513149,
-     "year": 2025,
+     "value": 9575152,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -125,8 +125,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 138,
-     "year": 2025,
+     "value": 115,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -151,9 +151,9 @@
    },
    "stats": {
     "population": {
-     "value": 43844111,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 41454761,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 652230,
@@ -179,8 +179,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 67.22,
-     "year": 2025,
+     "value": 63.56,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -205,9 +205,9 @@
    },
    "stats": {
     "population": {
-     "value": 94209,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 101489,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 440,
@@ -233,8 +233,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 214,
-     "year": 2025,
+     "value": 231,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -259,9 +259,9 @@
    },
    "stats": {
     "population": {
-     "value": 2349580,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 2811655,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 28748,
@@ -287,8 +287,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 81.73,
-     "year": 2025,
+     "value": 97.8,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -306,15 +306,15 @@
     40,
     45
    ],
-   "fame": 355,
+   "fame": 356,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Armenia",
     "hu": "https://hu.wikipedia.org/wiki/%C3%96rm%C3%A9nyorsz%C3%A1g"
    },
    "stats": {
     "population": {
-     "value": 3086700,
-     "year": 2025,
+     "value": 2962300,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -341,8 +341,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 104,
-     "year": 2025,
+     "value": 99.6,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -360,16 +360,16 @@
     -12.5,
     18.5
    ],
-   "fame": 323,
+   "fame": 324,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Angola",
     "hu": "https://hu.wikipedia.org/wiki/Angola"
    },
    "stats": {
     "population": {
-     "value": 39040039,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 36749906,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 1246700,
@@ -395,8 +395,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 31.31,
-     "year": 2025,
+     "value": 29.48,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -421,9 +421,9 @@
    },
    "stats": {
     "population": {
-     "value": 45851378,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 47327407,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 2780085,
@@ -449,8 +449,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 16.49,
-     "year": 2025,
+     "value": 17.02,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -475,9 +475,9 @@
    },
    "stats": {
     "population": {
-     "value": 9208163,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 8979894,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 83879,
@@ -504,8 +504,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 110,
-     "year": 2025,
+     "value": 107,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -584,9 +584,9 @@
    },
    "stats": {
     "population": {
-     "value": 10246996,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 10180770,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 86600,
@@ -613,7 +613,7 @@
     },
     "density": {
      "value": 118,
-     "year": 2025,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -638,9 +638,9 @@
    },
    "stats": {
     "population": {
-     "value": 3140095,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 3816459,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 51209,
@@ -666,8 +666,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 61.32,
-     "year": 2025,
+     "value": 74.53,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -692,9 +692,9 @@
    },
    "stats": {
     "population": {
-     "value": 282623,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 303431,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 439,
@@ -720,8 +720,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 644,
-     "year": 2025,
+     "value": 691,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -746,9 +746,9 @@
    },
    "stats": {
     "population": {
-     "value": 175686899,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 171466990,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 147570,
@@ -774,8 +774,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 1191,
-     "year": 2025,
+     "value": 1162,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -793,7 +793,7 @@
     50.83333333,
     4
    ],
-   "fame": 384,
+   "fame": 385,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Belgium",
     "hu": "https://hu.wikipedia.org/wiki/Belgium"
@@ -854,9 +854,9 @@
    },
    "stats": {
     "population": {
-     "value": 24074580,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 23025776,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 274200,
@@ -882,8 +882,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 87.8,
-     "year": 2025,
+     "value": 83.97,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -955,16 +955,16 @@
     26,
     50.55
    ],
-   "fame": 306,
+   "fame": 307,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Bahrain",
     "hu": "https://hu.wikipedia.org/wiki/Bahrein"
    },
    "stats": {
     "population": {
-     "value": 1600366,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 1569666,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 787,
@@ -990,8 +990,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 2034,
-     "year": 2025,
+     "value": 1994,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1016,9 +1016,9 @@
    },
    "stats": {
     "population": {
-     "value": 14390003,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 13689450,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 27834,
@@ -1044,8 +1044,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 517,
-     "year": 2025,
+     "value": 492,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1070,9 +1070,9 @@
    },
    "stats": {
     "population": {
-     "value": 14814460,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 14111034,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 114763,
@@ -1098,8 +1098,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 129,
-     "year": 2025,
+     "value": 123,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1124,9 +1124,9 @@
    },
    "stats": {
     "population": {
-     "value": 466330,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 458949,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 5765,
@@ -1152,8 +1152,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 80.89,
-     "year": 2025,
+     "value": 79.61,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1178,9 +1178,9 @@
    },
    "stats": {
     "population": {
-     "value": 12581843,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 12244159,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 1098581,
@@ -1206,8 +1206,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 11.45,
-     "year": 2025,
+     "value": 11.15,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1286,9 +1286,9 @@
    },
    "stats": {
     "population": {
-     "value": 403033,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 399440,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 13878,
@@ -1314,8 +1314,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 29.04,
-     "year": 2025,
+     "value": 28.78,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1340,9 +1340,9 @@
    },
    "stats": {
     "population": {
-     "value": 796682,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 787424,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 38394,
@@ -1368,8 +1368,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 20.75,
-     "year": 2025,
+     "value": 20.51,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1394,9 +1394,9 @@
    },
    "stats": {
     "population": {
-     "value": 2562122,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 2480244,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 581737,
@@ -1422,8 +1422,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 4.4,
-     "year": 2025,
+     "value": 4.26,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1502,9 +1502,9 @@
    },
    "stats": {
     "population": {
-     "value": 422924,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 411106,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 22966,
@@ -1530,8 +1530,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 18.42,
-     "year": 2025,
+     "value": 17.9,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1556,9 +1556,9 @@
    },
    "stats": {
     "population": {
-     "value": 41651653,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 36991981,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 9984670,
@@ -1584,8 +1584,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 4.17,
-     "year": 2025,
+     "value": 3.7,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -1610,9 +1610,9 @@
    },
    "stats": {
     "population": {
-     "value": 112832473,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 105789731,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 2345410,
@@ -1638,8 +1638,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 48.11,
-     "year": 2025,
+     "value": 45.11,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1664,9 +1664,9 @@
    },
    "stats": {
     "population": {
-     "value": 5513282,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 5152421,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 622984,
@@ -1692,8 +1692,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 8.85,
-     "year": 2025,
+     "value": 8.27,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1718,9 +1718,9 @@
    },
    "stats": {
     "population": {
-     "value": 6484437,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 6142180,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 342000,
@@ -1746,8 +1746,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 18.96,
-     "year": 2025,
+     "value": 17.96,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1826,9 +1826,9 @@
    },
    "stats": {
     "population": {
-     "value": 32711547,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 31165654,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 322463,
@@ -1854,8 +1854,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 101,
-     "year": 2025,
+     "value": 96.65,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -1873,16 +1873,16 @@
     -30,
     -71
    ],
-   "fame": 383,
+   "fame": 384,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Chile",
     "hu": "https://hu.wikipedia.org/wiki/Chile"
    },
    "stats": {
     "population": {
-     "value": 19859921,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 19458000,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 756102,
@@ -1908,8 +1908,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 26.27,
-     "year": 2025,
+     "value": 25.73,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -1934,9 +1934,9 @@
    },
    "stats": {
     "population": {
-     "value": 29879337,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 28372687,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 475442,
@@ -1962,8 +1962,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 62.85,
-     "year": 2025,
+     "value": 59.68,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -2042,9 +2042,9 @@
    },
    "stats": {
     "population": {
-     "value": 53425635,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 52321152,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 1141748,
@@ -2070,8 +2070,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 46.79,
-     "year": 2025,
+     "value": 45.83,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -2096,9 +2096,9 @@
    },
    "stats": {
     "population": {
-     "value": 5152950,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 5265575,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 51180,
@@ -2124,8 +2124,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 101,
-     "year": 2025,
+     "value": 103,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -2150,9 +2150,9 @@
    },
    "stats": {
     "population": {
-     "value": 10937203,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 10985974,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 109884,
@@ -2178,8 +2178,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 99.53,
-     "year": 2025,
+     "value": 99.98,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -2204,8 +2204,8 @@
    },
    "stats": {
     "population": {
-     "value": 527326,
-     "year": 2025,
+     "value": 516649,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -2232,8 +2232,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 131,
-     "year": 2025,
+     "value": 128,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -2258,9 +2258,9 @@
    },
    "stats": {
     "population": {
-     "value": 1370754,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 1344976,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 9242,
@@ -2286,8 +2286,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 148,
-     "year": 2025,
+     "value": 146,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -2420,9 +2420,9 @@
    },
    "stats": {
     "population": {
-     "value": 1184076,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 1152944,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 23200,
@@ -2448,8 +2448,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 51.04,
-     "year": 2025,
+     "value": 49.7,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -2474,8 +2474,8 @@
    },
    "stats": {
     "population": {
-     "value": 6009169,
-     "year": 2025,
+     "value": 5856733,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -2502,8 +2502,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 140,
-     "year": 2025,
+     "value": 136,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -2528,9 +2528,9 @@
    },
    "stats": {
     "population": {
-     "value": 65871,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 74656,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 751,
@@ -2556,8 +2556,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 87.71,
-     "year": 2025,
+     "value": 99.41,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -2582,9 +2582,9 @@
    },
    "stats": {
     "population": {
-     "value": 11520487,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 10760028,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 48671,
@@ -2610,8 +2610,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 237,
-     "year": 2025,
+     "value": 221,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -2636,9 +2636,9 @@
    },
    "stats": {
     "population": {
-     "value": 47435312,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 46164219,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 2381741,
@@ -2664,8 +2664,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 19.92,
-     "year": 2025,
+     "value": 19.38,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -2690,9 +2690,9 @@
    },
    "stats": {
     "population": {
-     "value": 18289896,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 16938986,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 257204,
@@ -2719,8 +2719,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 71.11,
-     "year": 2025,
+     "value": 65.86,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -2800,9 +2800,9 @@
    },
    "stats": {
     "population": {
-     "value": 118365995,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 114535772,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 1010408,
@@ -2828,8 +2828,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 117,
-     "year": 2025,
+     "value": 113,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -2854,8 +2854,8 @@
    },
    "stats": {
     "population": {
-     "value": 3607003,
-     "year": 2025,
+     "value": 3350183,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -2882,8 +2882,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 30.67,
-     "year": 2025,
+     "value": 28.49,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -2908,9 +2908,9 @@
    },
    "stats": {
     "population": {
-     "value": 49355143,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 48592909,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 505990,
@@ -2936,8 +2936,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 97.54,
-     "year": 2025,
+     "value": 96.04,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -2962,9 +2962,9 @@
    },
    "stats": {
     "population": {
-     "value": 135472051,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 128691692,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 1129819,
@@ -2990,8 +2990,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 120,
-     "year": 2025,
+     "value": 114,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -3071,8 +3071,8 @@
    },
    "stats": {
     "population": {
-     "value": 933154,
-     "year": 2025,
+     "value": 916711,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -3099,8 +3099,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 51.06,
-     "year": 2025,
+     "value": 50.16,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -3125,9 +3125,9 @@
    },
    "stats": {
     "population": {
-     "value": 113683,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 75817,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 702,
@@ -3153,8 +3153,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 162,
-     "year": 2025,
+     "value": 108,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -3233,8 +3233,8 @@
    },
    "stats": {
     "population": {
-     "value": 2593130,
-     "year": 2025,
+     "value": 2376722,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -3261,8 +3261,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 9.69,
-     "year": 2025,
+     "value": 8.88,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -3287,9 +3287,9 @@
    },
    "stats": {
     "population": {
-     "value": 69487000,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 67326569,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 242495,
@@ -3315,8 +3315,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 287,
-     "year": 2025,
+     "value": 278,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -3341,9 +3341,9 @@
    },
    "stats": {
     "population": {
-     "value": 117303,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 114299,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 349,
@@ -3369,8 +3369,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 336,
-     "year": 2025,
+     "value": 328,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -3395,9 +3395,9 @@
    },
    "stats": {
     "population": {
-     "value": 3935766,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 3929581,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 69700,
@@ -3423,8 +3423,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 56.47,
-     "year": 2025,
+     "value": 56.38,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -3449,9 +3449,9 @@
    },
    "stats": {
     "population": {
-     "value": 35064272,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 32833031,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 238535,
@@ -3477,8 +3477,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 147,
-     "year": 2025,
+     "value": 138,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -3503,9 +3503,9 @@
    },
    "stats": {
     "population": {
-     "value": 2822093,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 2639916,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 11300,
@@ -3527,8 +3527,8 @@
      "source": "worldbank"
     },
     "density": {
-     "value": 250,
-     "year": 2025,
+     "value": 234,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -3607,9 +3607,9 @@
    },
    "stats": {
     "population": {
-     "value": 1938431,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 1847549,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 28051,
@@ -3635,8 +3635,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 69.1,
-     "year": 2025,
+     "value": 65.86,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -3661,9 +3661,9 @@
    },
    "stats": {
     "population": {
-     "value": 10413962,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 10482487,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 131957,
@@ -3689,8 +3689,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 78.92,
-     "year": 2025,
+     "value": 79.44,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -3715,8 +3715,8 @@
    },
    "stats": {
     "population": {
-     "value": 18687881,
-     "year": 2025,
+     "value": 17598650,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -3743,8 +3743,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 172,
-     "year": 2025,
+     "value": 162,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -3769,8 +3769,8 @@
    },
    "stats": {
     "population": {
-     "value": 2249515,
-     "year": 2025,
+     "value": 2058841,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -3797,8 +3797,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 62.27,
-     "year": 2025,
+     "value": 56.99,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -3823,9 +3823,9 @@
    },
    "stats": {
     "population": {
-     "value": 835986,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 878674,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 214970,
@@ -3851,8 +3851,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 3.89,
-     "year": 2025,
+     "value": 4.09,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -3877,8 +3877,8 @@
    },
    "stats": {
     "population": {
-     "value": 11005850,
-     "year": 2025,
+     "value": 10289877,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -3905,8 +3905,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 97.84,
-     "year": 2025,
+     "value": 91.47,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -3931,9 +3931,9 @@
    },
    "stats": {
     "population": {
-     "value": 3876200,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 3871833,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 56594,
@@ -3959,8 +3959,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 68.49,
-     "year": 2025,
+     "value": 68.41,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -3985,8 +3985,8 @@
    },
    "stats": {
     "population": {
-     "value": 11906095,
-     "year": 2025,
+     "value": 11374586,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -4013,8 +4013,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 429,
-     "year": 2025,
+     "value": 410,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -4039,9 +4039,9 @@
    },
    "stats": {
     "population": {
-     "value": 9514251,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 9603634,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 93011,
@@ -4067,8 +4067,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 102,
-     "year": 2025,
+     "value": 103,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -4093,9 +4093,9 @@
    },
    "stats": {
     "population": {
-     "value": 285721236,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 275439000,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 1916907,
@@ -4121,8 +4121,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 149,
-     "year": 2025,
+     "value": 144,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -4147,9 +4147,9 @@
    },
    "stats": {
     "population": {
-     "value": 5484367,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 5149139,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 69797,
@@ -4175,8 +4175,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 78.58,
-     "year": 2025,
+     "value": 73.77,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -4201,9 +4201,9 @@
    },
    "stats": {
     "population": {
-     "value": 10122800,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 9840000,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 20770,
@@ -4229,8 +4229,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 487,
-     "year": 2025,
+     "value": 474,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -4255,8 +4255,8 @@
    },
    "stats": {
     "population": {
-     "value": 1463865525,
-     "year": 2025,
+     "value": 1414203896,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -4283,8 +4283,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 445,
-     "year": 2025,
+     "value": 430,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -4309,8 +4309,8 @@
    },
    "stats": {
     "population": {
-     "value": 47020774,
-     "year": 2025,
+     "value": 43071211,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -4337,8 +4337,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 108,
-     "year": 2025,
+     "value": 98.54,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -4417,8 +4417,8 @@
    },
    "stats": {
     "population": {
-     "value": 392404,
-     "year": 2025,
+     "value": 372520,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -4445,8 +4445,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 3.81,
-     "year": 2025,
+     "value": 3.62,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -4471,9 +4471,9 @@
    },
    "stats": {
     "population": {
-     "value": 58915656,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 58850717,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 302068,
@@ -4500,7 +4500,7 @@
     },
     "density": {
      "value": 195,
-     "year": 2025,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -4525,8 +4525,8 @@
    },
    "stats": {
     "population": {
-     "value": 2837077,
-     "year": 2025,
+     "value": 2837682,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -4554,7 +4554,7 @@
     },
     "density": {
      "value": 258,
-     "year": 2025,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -4579,8 +4579,8 @@
    },
    "stats": {
     "population": {
-     "value": 11520684,
-     "year": 2025,
+     "value": 11066356,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -4607,8 +4607,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 129,
-     "year": 2025,
+     "value": 124,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -4633,9 +4633,9 @@
    },
    "stats": {
     "population": {
-     "value": 123366734,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 123802000,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 377974,
@@ -4662,8 +4662,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 326,
-     "year": 2025,
+     "value": 328,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -4688,8 +4688,8 @@
    },
    "stats": {
     "population": {
-     "value": 57532493,
-     "year": 2025,
+     "value": 53219166,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -4716,8 +4716,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 98.97,
-     "year": 2025,
+     "value": 91.55,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -4796,9 +4796,9 @@
    },
    "stats": {
     "population": {
-     "value": 17847982,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 17423880,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 181035,
@@ -4824,8 +4824,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 98.59,
-     "year": 2025,
+     "value": 96.25,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -4850,9 +4850,9 @@
    },
    "stats": {
     "population": {
-     "value": 136488,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 134518,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 811,
@@ -4878,8 +4878,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 168,
-     "year": 2025,
+     "value": 166,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -4904,9 +4904,9 @@
    },
    "stats": {
     "population": {
-     "value": 882847,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 902348,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 2034,
@@ -4932,8 +4932,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 434,
-     "year": 2025,
+     "value": 444,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -5012,9 +5012,9 @@
    },
    "stats": {
     "population": {
-     "value": 26571036,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 26418204,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 120540,
@@ -5030,8 +5030,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 220,
-     "year": 2025,
+     "value": 219,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -5056,8 +5056,8 @@
    },
    "stats": {
     "population": {
-     "value": 51684564,
-     "year": 2025,
+     "value": 51769539,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -5084,8 +5084,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 515,
-     "year": 2025,
+     "value": 516,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -5110,8 +5110,8 @@
    },
    "stats": {
     "population": {
-     "value": 4865298,
-     "year": 2025,
+     "value": 4360865,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -5138,8 +5138,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 273,
-     "year": 2025,
+     "value": 245,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -5164,9 +5164,9 @@
    },
    "stats": {
     "population": {
-     "value": 20843754,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 20139914,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 2724910,
@@ -5192,8 +5192,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 7.65,
-     "year": 2025,
+     "value": 7.39,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -5218,8 +5218,8 @@
    },
    "stats": {
     "population": {
-     "value": 7873046,
-     "year": 2025,
+     "value": 7453194,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -5246,8 +5246,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 33.25,
-     "year": 2025,
+     "value": 31.47,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -5272,8 +5272,8 @@
    },
    "stats": {
     "population": {
-     "value": 5849421,
-     "year": 2025,
+     "value": 5718122,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -5300,8 +5300,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 560,
-     "year": 2025,
+     "value": 547,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -5326,9 +5326,9 @@
    },
    "stats": {
     "population": {
-     "value": 180149,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 167591,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 617,
@@ -5354,8 +5354,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 292,
-     "year": 2025,
+     "value": 272,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -5380,8 +5380,8 @@
    },
    "stats": {
     "population": {
-     "value": 41024,
-     "year": 2025,
+     "value": 39182,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -5408,8 +5408,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 255,
-     "year": 2025,
+     "value": 243,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -5434,8 +5434,8 @@
    },
    "stats": {
     "population": {
-     "value": 21756000,
-     "year": 2025,
+     "value": 22156000,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -5462,8 +5462,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 332,
-     "year": 2025,
+     "value": 338,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -5488,9 +5488,9 @@
    },
    "stats": {
     "population": {
-     "value": 5731206,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 5214030,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 111369,
@@ -5516,8 +5516,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 51.46,
-     "year": 2025,
+     "value": 46.82,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -5542,8 +5542,8 @@
    },
    "stats": {
     "population": {
-     "value": 2363325,
-     "year": 2025,
+     "value": 2261542,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -5570,8 +5570,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 77.86,
-     "year": 2025,
+     "value": 74.5,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -5596,9 +5596,9 @@
    },
    "stats": {
     "population": {
-     "value": 2888774,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 2860002,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 65300,
@@ -5624,8 +5624,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 44.24,
-     "year": 2025,
+     "value": 43.8,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -5760,9 +5760,9 @@
    },
    "stats": {
     "population": {
-     "value": 7458555,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 7381023,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 1759540,
@@ -5788,8 +5788,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 4.24,
-     "year": 2025,
+     "value": 4.19,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -5814,9 +5814,9 @@
    },
    "stats": {
     "population": {
-     "value": 38430770,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 36828330,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 446550,
@@ -5842,8 +5842,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 86.06,
-     "year": 2025,
+     "value": 82.47,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -5922,9 +5922,9 @@
    },
    "stats": {
     "population": {
-     "value": 2360527,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 2409207,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 33844,
@@ -5950,8 +5950,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 69.75,
-     "year": 2025,
+     "value": 71.19,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -5976,9 +5976,9 @@
    },
    "stats": {
     "population": {
-     "value": 623129,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 617213,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 13883,
@@ -6004,8 +6004,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 44.88,
-     "year": 2025,
+     "value": 44.46,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -6030,9 +6030,9 @@
    },
    "stats": {
     "population": {
-     "value": 32740678,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 31964956,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 587295,
@@ -6058,8 +6058,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 55.75,
-     "year": 2025,
+     "value": 54.43,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -6084,8 +6084,8 @@
    },
    "stats": {
     "population": {
-     "value": 36282,
-     "year": 2025,
+     "value": 41367,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -6112,8 +6112,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 200,
-     "year": 2025,
+     "value": 229,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6138,9 +6138,9 @@
    },
    "stats": {
     "population": {
-     "value": 1820909,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 1836713,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 25713,
@@ -6166,8 +6166,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 70.82,
-     "year": 2025,
+     "value": 71.43,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6192,9 +6192,9 @@
    },
    "stats": {
     "population": {
-     "value": 25198821,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 22395489,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 1241231,
@@ -6220,8 +6220,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 20.3,
-     "year": 2025,
+     "value": 18.04,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -6246,8 +6246,8 @@
    },
    "stats": {
     "population": {
-     "value": 54850648,
-     "year": 2025,
+     "value": 53387102,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -6274,8 +6274,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 81.07,
-     "year": 2025,
+     "value": 78.91,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6300,9 +6300,9 @@
    },
    "stats": {
     "population": {
-     "value": 3568978,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 3409939,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 1564116,
@@ -6328,8 +6328,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 2.28,
-     "year": 2025,
+     "value": 2.18,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6354,9 +6354,9 @@
    },
    "stats": {
     "population": {
-     "value": 5315065,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 4736139,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 1030700,
@@ -6382,8 +6382,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 5.16,
-     "year": 2025,
+     "value": 4.6,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -6408,9 +6408,9 @@
    },
    "stats": {
     "population": {
-     "value": 579704,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 553214,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 316,
@@ -6436,8 +6436,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 1835,
-     "year": 2025,
+     "value": 1751,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -6462,8 +6462,8 @@
    },
    "stats": {
     "population": {
-     "value": 1243741,
-     "year": 2025,
+     "value": 1266334,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -6490,8 +6490,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 610,
-     "year": 2025,
+     "value": 621,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6516,8 +6516,8 @@
    },
    "stats": {
     "population": {
-     "value": 529676,
-     "year": 2025,
+     "value": 516154,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -6544,8 +6544,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 1777,
-     "year": 2025,
+     "value": 1732,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6570,8 +6570,8 @@
    },
    "stats": {
     "population": {
-     "value": 22216120,
-     "year": 2025,
+     "value": 20047258,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -6598,8 +6598,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 188,
-     "year": 2025,
+     "value": 169,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6624,9 +6624,9 @@
    },
    "stats": {
     "population": {
-     "value": 131946900,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 132274416,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 1960647,
@@ -6652,8 +6652,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 67.3,
-     "year": 2025,
+     "value": 67.46,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -6732,8 +6732,8 @@
    },
    "stats": {
     "population": {
-     "value": 35631653,
-     "year": 2025,
+     "value": 31707800,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -6760,8 +6760,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 44.45,
-     "year": 2025,
+     "value": 39.56,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6786,8 +6786,8 @@
    },
    "stats": {
     "population": {
-     "value": 3092816,
-     "year": 2025,
+     "value": 2810548,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -6814,8 +6814,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 3.75,
-     "year": 2025,
+     "value": 3.4,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6840,8 +6840,8 @@
    },
    "stats": {
     "population": {
-     "value": 27917831,
-     "year": 2025,
+     "value": 24502140,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -6868,8 +6868,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 22.03,
-     "year": 2025,
+     "value": 19.34,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6894,9 +6894,9 @@
    },
    "stats": {
     "population": {
-     "value": 237527782,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 211400708,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 923768,
@@ -6922,8 +6922,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 257,
-     "year": 2025,
+     "value": 229,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6948,8 +6948,8 @@
    },
    "stats": {
     "population": {
-     "value": 7007502,
-     "year": 2025,
+     "value": 6644741,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -6976,8 +6976,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 58.23,
-     "year": 2025,
+     "value": 55.22,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -6985,7 +6985,7 @@
   {
    "code": "NL",
    "iso3": "NLD",
-   "qid": "Q29999",
+   "qid": "Q55",
    "name": {
     "en": "Netherlands",
     "hu": "Hollandia"
@@ -6995,19 +6995,19 @@
     52.5,
     5.75
    ],
-   "fame": 108,
+   "fame": 375,
    "wiki": {
-    "en": "https://en.wikipedia.org/wiki/Kingdom_of_the_Netherlands",
-    "hu": "https://hu.wikipedia.org/wiki/Holland_Kir%C3%A1lys%C3%A1g"
+    "en": "https://en.wikipedia.org/wiki/Netherlands",
+    "hu": "https://hu.wikipedia.org/wiki/Hollandia"
    },
    "stats": {
     "population": {
-     "value": 18087633,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 17942942,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
-     "value": 42201,
+     "value": 37378,
      "source": "wikidata"
     },
     "gdp": {
@@ -7030,8 +7030,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 429,
-     "year": 2025,
+     "value": 480,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -7111,9 +7111,9 @@
    },
    "stats": {
     "population": {
-     "value": 29618118,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 29164578,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 147181,
@@ -7139,8 +7139,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 201,
-     "year": 2025,
+     "value": 198,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -7165,8 +7165,8 @@
    },
    "stats": {
     "population": {
-     "value": 12025,
-     "year": 2025,
+     "value": 11709,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -7193,8 +7193,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 567,
-     "year": 2025,
+     "value": 552,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -7219,9 +7219,9 @@
    },
    "stats": {
     "population": {
-     "value": 5324700,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 5307800,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 268021,
@@ -7247,8 +7247,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 19.87,
-     "year": 2025,
+     "value": 19.8,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -7273,8 +7273,8 @@
    },
    "stats": {
     "population": {
-     "value": 5494691,
-     "year": 2025,
+     "value": 4500424,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -7301,8 +7301,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 17.75,
-     "year": 2025,
+     "value": 14.54,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -7435,8 +7435,8 @@
    },
    "stats": {
     "population": {
-     "value": 10762817,
-     "year": 2025,
+     "value": 10012896,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -7463,8 +7463,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 23.25,
-     "year": 2025,
+     "value": 21.63,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -7489,9 +7489,9 @@
    },
    "stats": {
     "population": {
-     "value": 116786962,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 112729484,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 343448,
@@ -7517,8 +7517,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 340,
-     "year": 2025,
+     "value": 328,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -7543,9 +7543,9 @@
    },
    "stats": {
     "population": {
-     "value": 255219554,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 223773700,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 881913,
@@ -7571,8 +7571,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 289,
-     "year": 2025,
+     "value": 254,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -7597,9 +7597,9 @@
    },
    "stats": {
     "population": {
-     "value": 36435861,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 37563071,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 312683,
@@ -7625,8 +7625,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 117,
-     "year": 2025,
+     "value": 120,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -7651,9 +7651,9 @@
    },
    "stats": {
     "population": {
-     "value": 5413596,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 5227193,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 6020,
@@ -7679,8 +7679,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 899,
-     "year": 2025,
+     "value": 868,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -7705,9 +7705,9 @@
    },
    "stats": {
     "population": {
-     "value": 10804871,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 10347892,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 92225,
@@ -7734,8 +7734,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 117,
-     "year": 2025,
+     "value": 112,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -7760,8 +7760,8 @@
    },
    "stats": {
     "population": {
-     "value": 17663,
-     "year": 2025,
+     "value": 17783,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -7788,8 +7788,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 37.9,
-     "year": 2025,
+     "value": 38.16,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -7814,8 +7814,8 @@
    },
    "stats": {
     "population": {
-     "value": 7013078,
-     "year": 2025,
+     "value": 6684182,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -7842,8 +7842,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 17.24,
-     "year": 2025,
+     "value": 16.43,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -7868,8 +7868,8 @@
    },
    "stats": {
     "population": {
-     "value": 2972215,
-     "year": 2025,
+     "value": 2504910,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -7896,8 +7896,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 260,
-     "year": 2025,
+     "value": 219,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -7922,9 +7922,9 @@
    },
    "stats": {
     "population": {
-     "value": 19020271,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 19053815,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 238397,
@@ -7950,8 +7950,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 79.78,
-     "year": 2025,
+     "value": 79.92,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -7976,9 +7976,9 @@
    },
    "stats": {
     "population": {
-     "value": 6549143,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 6605168,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 88499,
@@ -8004,8 +8004,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 74,
-     "year": 2025,
+     "value": 74.64,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -8139,8 +8139,8 @@
    },
    "stats": {
     "population": {
-     "value": 36973555,
-     "year": 2025,
+     "value": 30784383,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -8167,8 +8167,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 16.43,
-     "year": 2025,
+     "value": 13.68,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -8193,8 +8193,8 @@
    },
    "stats": {
     "population": {
-     "value": 838645,
-     "year": 2025,
+     "value": 762591,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -8221,8 +8221,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 29.53,
-     "year": 2025,
+     "value": 26.85,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -8247,9 +8247,9 @@
    },
    "stats": {
     "population": {
-     "value": 122730,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 119773,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 459,
@@ -8275,8 +8275,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 267,
-     "year": 2025,
+     "value": 261,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -8301,8 +8301,8 @@
    },
    "stats": {
     "population": {
-     "value": 51662147,
-     "year": 2025,
+     "value": 48066924,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -8329,8 +8329,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 27.51,
-     "year": 2025,
+     "value": 25.59,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -8410,9 +8410,9 @@
    },
    "stats": {
     "population": {
-     "value": 6111175,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 5866139,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 719,
@@ -8438,8 +8438,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 8500,
-     "year": 2025,
+     "value": 8159,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -8464,8 +8464,8 @@
    },
    "stats": {
     "population": {
-     "value": 2130986,
-     "year": 2025,
+     "value": 2108079,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -8492,8 +8492,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 105,
-     "year": 2025,
+     "value": 104,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -8573,8 +8573,8 @@
    },
    "stats": {
     "population": {
-     "value": 8819794,
-     "year": 2025,
+     "value": 8094602,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -8601,8 +8601,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 123,
-     "year": 2025,
+     "value": 113,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -8681,9 +8681,9 @@
    },
    "stats": {
     "population": {
-     "value": 18931966,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 16876720,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 196722,
@@ -8709,8 +8709,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 96.24,
-     "year": 2025,
+     "value": 85.79,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -8735,8 +8735,8 @@
    },
    "stats": {
     "population": {
-     "value": 19654739,
-     "year": 2025,
+     "value": 17271431,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -8763,8 +8763,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 30.82,
-     "year": 2025,
+     "value": 27.09,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -8789,8 +8789,8 @@
    },
    "stats": {
     "population": {
-     "value": 639850,
-     "year": 2025,
+     "value": 617896,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -8817,8 +8817,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 3.92,
-     "year": 2025,
+     "value": 3.78,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -8843,8 +8843,8 @@
    },
    "stats": {
     "population": {
-     "value": 12188788,
-     "year": 2025,
+     "value": 10865780,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -8871,8 +8871,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 18.92,
-     "year": 2025,
+     "value": 16.86,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -8897,8 +8897,8 @@
    },
    "stats": {
     "population": {
-     "value": 240254,
-     "year": 2025,
+     "value": 221961,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -8925,8 +8925,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 240,
-     "year": 2025,
+     "value": 222,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -8951,9 +8951,9 @@
    },
    "stats": {
     "population": {
-     "value": 6365503,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 6029976,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 21041,
@@ -8979,8 +8979,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 303,
-     "year": 2025,
+     "value": 287,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -9005,9 +9005,9 @@
    },
    "stats": {
     "population": {
-     "value": 25620427,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 23865423,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 185180,
@@ -9033,8 +9033,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 138,
-     "year": 2025,
+     "value": 129,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -9059,9 +9059,9 @@
    },
    "stats": {
     "population": {
-     "value": 1256174,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 1230506,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 17364,
@@ -9087,8 +9087,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 72.34,
-     "year": 2025,
+     "value": 70.87,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -9113,9 +9113,9 @@
    },
    "stats": {
     "population": {
-     "value": 21003705,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 19319064,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 1284000,
@@ -9141,8 +9141,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 16.36,
-     "year": 2025,
+     "value": 15.05,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -9167,8 +9167,8 @@
    },
    "stats": {
     "population": {
-     "value": 8591626,
-     "year": 2025,
+     "value": 7936176,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -9195,8 +9195,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 151,
-     "year": 2025,
+     "value": 140,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -9221,8 +9221,8 @@
    },
    "stats": {
     "population": {
-     "value": 71619863,
-     "year": 2025,
+     "value": 71727332,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -9250,7 +9250,7 @@
     },
     "density": {
      "value": 140,
-     "year": 2025,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -9275,9 +9275,9 @@
    },
    "stats": {
     "population": {
-     "value": 10786734,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 9504000,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 143100,
@@ -9303,8 +9303,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 75.38,
-     "year": 2025,
+     "value": 66.42,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -9329,9 +9329,9 @@
    },
    "stats": {
     "population": {
-     "value": 1418517,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 1400638,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 14919,
@@ -9357,8 +9357,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 95.08,
-     "year": 2025,
+     "value": 93.88,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -9383,9 +9383,9 @@
    },
    "stats": {
     "population": {
-     "value": 7618847,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 6117933,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 491210,
@@ -9411,8 +9411,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 15.51,
-     "year": 2025,
+     "value": 12.45,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -9437,8 +9437,8 @@
    },
    "stats": {
     "population": {
-     "value": 12348573,
-     "year": 2025,
+     "value": 12048622,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -9465,8 +9465,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 75.48,
-     "year": 2025,
+     "value": 73.64,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -9491,8 +9491,8 @@
    },
    "stats": {
     "population": {
-     "value": 103742,
-     "year": 2025,
+     "value": 105490,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -9519,8 +9519,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 139,
-     "year": 2025,
+     "value": 141,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -9545,9 +9545,9 @@
    },
    "stats": {
     "population": {
-     "value": 85878556,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 85372377,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 783562,
@@ -9573,8 +9573,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 110,
-     "year": 2025,
+     "value": 109,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -9599,8 +9599,8 @@
    },
    "stats": {
     "population": {
-     "value": 1367764,
-     "year": 2025,
+     "value": 1367558,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -9628,7 +9628,7 @@
     },
     "density": {
      "value": 267,
-     "year": 2025,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -9653,9 +9653,9 @@
    },
    "stats": {
     "population": {
-     "value": 9492,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 10643,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 25.63,
@@ -9681,8 +9681,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 370,
-     "year": 2025,
+     "value": 415,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -9751,8 +9751,8 @@
    },
    "stats": {
     "population": {
-     "value": 70545865,
-     "year": 2025,
+     "value": 62830412,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -9779,8 +9779,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 74.47,
-     "year": 2025,
+     "value": 66.33,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -9805,9 +9805,9 @@
    },
    "stats": {
     "population": {
-     "value": 38980376,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 41167335,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 603550,
@@ -9833,8 +9833,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 64.59,
-     "year": 2025,
+     "value": 68.21,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -9859,9 +9859,9 @@
    },
    "stats": {
     "population": {
-     "value": 51384894,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 47123531,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 241038,
@@ -9887,8 +9887,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 213,
-     "year": 2025,
+     "value": 196,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -9913,9 +9913,9 @@
    },
    "stats": {
     "population": {
-     "value": 341784857,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 340110988,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 9833517,
@@ -9941,8 +9941,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 34.76,
-     "year": 2025,
+     "value": 34.59,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -9967,9 +9967,9 @@
    },
    "stats": {
     "population": {
-     "value": 3384688,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 3444263,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 176215,
@@ -9995,8 +9995,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 19.21,
-     "year": 2025,
+     "value": 19.55,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -10021,9 +10021,9 @@
    },
    "stats": {
     "population": {
-     "value": 37053428,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 34915100,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 448978,
@@ -10049,8 +10049,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 82.53,
-     "year": 2025,
+     "value": 77.77,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -10114,9 +10114,9 @@
    },
    "stats": {
     "population": {
-     "value": 99924,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 109296,
+     "year": 2023,
+     "source": "wikidata"
     },
     "area": {
      "value": 389,
@@ -10142,8 +10142,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 257,
-     "year": 2025,
+     "value": 281,
+     "year": 2023,
      "source": "derived"
     }
    }
@@ -10168,9 +10168,9 @@
    },
    "stats": {
     "population": {
-     "value": 28516896,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 31250306,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 912050,
@@ -10196,8 +10196,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 31.27,
-     "year": 2025,
+     "value": 34.26,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -10222,8 +10222,8 @@
    },
    "stats": {
     "population": {
-     "value": 101598527,
-     "year": 2025,
+     "value": 98935098,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -10250,8 +10250,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 306,
-     "year": 2025,
+     "value": 298,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -10276,8 +10276,8 @@
    },
    "stats": {
     "population": {
-     "value": 335169,
-     "year": 2025,
+     "value": 305868,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -10304,8 +10304,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 27.5,
-     "year": 2025,
+     "value": 25.09,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -10330,9 +10330,9 @@
    },
    "stats": {
     "population": {
-     "value": 219306,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 200010,
+     "year": 2021,
+     "source": "wikidata"
     },
     "area": {
      "value": 2842,
@@ -10358,8 +10358,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 77.17,
-     "year": 2025,
+     "value": 70.38,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -10384,9 +10384,9 @@
    },
    "stats": {
     "population": {
-     "value": 1576876,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 1586659,
+     "year": 2024,
+     "source": "wikidata"
     },
     "area": {
      "value": 10909,
@@ -10413,7 +10413,7 @@
     },
     "density": {
      "value": 145,
-     "year": 2025,
+     "year": 2024,
      "source": "derived"
     }
    }
@@ -10438,8 +10438,8 @@
    },
    "stats": {
     "population": {
-     "value": 41773878,
-     "year": 2025,
+     "value": 37140230,
+     "year": 2021,
      "source": "worldbank"
     },
     "area": {
@@ -10466,8 +10466,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 91.71,
-     "year": 2025,
+     "value": 81.54,
+     "year": 2021,
      "source": "derived"
     }
    }
@@ -10492,9 +10492,9 @@
    },
    "stats": {
     "population": {
-     "value": 64747319,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 62027503,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 1220813,
@@ -10520,8 +10520,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 53.04,
-     "year": 2025,
+     "value": 50.81,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -10546,9 +10546,9 @@
    },
    "stats": {
     "population": {
-     "value": 21913874,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 19610769,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 752618,
@@ -10575,8 +10575,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 29.12,
-     "year": 2025,
+     "value": 26.06,
+     "year": 2022,
      "source": "derived"
     }
    }
@@ -10601,9 +10601,9 @@
    },
    "stats": {
     "population": {
-     "value": 16950795,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 15178979,
+     "year": 2022,
+     "source": "wikidata"
     },
     "area": {
      "value": 390757,
@@ -10629,8 +10629,8 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 43.38,
-     "year": 2025,
+     "value": 38.85,
+     "year": 2022,
      "source": "derived"
     }
    }
