@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T15:12:38.600Z",
+ "generatedAt": "2026-12-14T20:46:13.861Z",
  "sources": {
   "wikidata": {
    "name": "Wikidata / Wikipedia",
@@ -57,8 +57,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 54292,
-     "year": 2025,
+     "value": 37361,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -90,7 +90,7 @@
     24,
     54
    ],
-   "fame": 320,
+   "fame": 319,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/United_Arab_Emirates",
     "hu": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Arab_Em%C3%ADrs%C3%A9gek"
@@ -111,8 +111,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 50274,
-     "year": 2024,
+     "value": 37992,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -165,8 +165,8 @@
      "source": "wikidata"
     },
     "gdpPerCapita": {
-     "value": 417,
-     "year": 2024,
+     "value": 511,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -219,8 +219,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 24819,
-     "year": 2025,
+     "value": 15370,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -252,7 +252,7 @@
     41,
     20
    ],
-   "fame": 387,
+   "fame": 388,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Albania",
     "hu": "https://hu.wikipedia.org/wiki/Alb%C3%A1nia"
@@ -273,8 +273,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 12998,
-     "year": 2025,
+     "value": 6028,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -327,8 +327,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 9474,
-     "year": 2025,
+     "value": 4269,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -360,7 +360,7 @@
     -12.5,
     18.5
    ],
-   "fame": 325,
+   "fame": 326,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Angola",
     "hu": "https://hu.wikipedia.org/wiki/Angola"
@@ -381,8 +381,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3129,
-     "year": 2025,
+     "value": 1749,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -435,8 +435,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 14898,
-     "year": 2025,
+     "value": 8536,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -490,8 +490,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 62930,
-     "year": 2025,
+     "value": 48716,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -544,8 +544,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 65130,
-     "year": 2025,
+     "value": 51983,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -598,8 +598,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 7411,
-     "year": 2025,
+     "value": 4230,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -652,8 +652,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 10382,
-     "year": 2025,
+     "value": 6130,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -706,8 +706,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 28365,
-     "year": 2025,
+     "value": 19181,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -760,8 +760,8 @@
      "source": "wikidata"
     },
     "gdpPerCapita": {
-     "value": 2597,
-     "year": 2025,
+     "value": 2249,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -814,8 +814,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 60750,
-     "year": 2025,
+     "value": 45906,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -868,8 +868,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1148,
-     "year": 2025,
+     "value": 825,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -922,8 +922,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 20328,
-     "year": 2025,
+     "value": 10761,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -976,8 +976,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 30597,
-     "year": 2025,
+     "value": 24343,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1030,8 +1030,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 234,
-     "year": 2025,
+     "value": 253,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1084,8 +1084,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1658,
-     "year": 2025,
+     "value": 1200,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1138,8 +1138,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 32235,
-     "year": 2025,
+     "value": 26834,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1192,8 +1192,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 5148,
-     "year": 2025,
+     "value": 3581,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1246,8 +1246,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 10713,
-     "year": 2025,
+     "value": 7074,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1300,8 +1300,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 39455,
-     "year": 2024,
+     "value": 26179,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1354,8 +1354,8 @@
      "source": "wikidata"
     },
     "gdpPerCapita": {
-     "value": 4493,
-     "year": 2025,
+     "value": 3192,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1408,9 +1408,9 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 7778,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 6711,
+     "year": 2020,
+     "source": "wikidata"
     },
     "lifeExpectancy": {
      "value": 69.3,
@@ -1462,8 +1462,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 10279,
-     "year": 2025,
+     "value": 6543,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1516,8 +1516,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 7865,
-     "year": 2025,
+     "value": 5239,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1570,8 +1570,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 55698,
-     "year": 2025,
+     "value": 43538,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1624,8 +1624,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 807,
-     "year": 2025,
+     "value": 486,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1678,8 +1678,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 556,
-     "year": 2025,
+     "value": 463,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1732,8 +1732,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 2515,
-     "year": 2025,
+     "value": 1994,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1765,7 +1765,7 @@
     47,
     8
    ],
-   "fame": 387,
+   "fame": 386,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Switzerland",
     "hu": "https://hu.wikipedia.org/wiki/Sv%C3%A1jc"
@@ -1786,8 +1786,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 114769,
-     "year": 2025,
+     "value": 87530,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1840,8 +1840,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3050,
-     "year": 2025,
+     "value": 2180,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1894,8 +1894,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 17995,
-     "year": 2025,
+     "value": 13118,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1948,8 +1948,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1972,
-     "year": 2025,
+     "value": 1556,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -1958,7 +1958,7 @@
      "source": "worldbank"
     },
     "highestPoint": {
-     "value": 4095,
+     "value": 4040,
      "source": "wikidata"
     },
     "density": {
@@ -1981,7 +1981,7 @@
     35,
     105
    ],
-   "fame": 401,
+   "fame": 402,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/China",
     "hu": "https://hu.wikipedia.org/wiki/K%C3%ADna"
@@ -2002,8 +2002,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 13862,
-     "year": 2025,
+     "value": 10627,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2056,8 +2056,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 8562,
-     "year": 2025,
+     "value": 5340,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2089,7 +2089,7 @@
     10,
     -84
    ],
-   "fame": 302,
+   "fame": 303,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Costa_Rica",
     "hu": "https://hu.wikipedia.org/wiki/Costa_Rica"
@@ -2110,8 +2110,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 19970,
-     "year": 2025,
+     "value": 12476,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2197,7 +2197,7 @@
     16,
     -24
    ],
-   "fame": 293,
+   "fame": 294,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Cape_Verde",
     "hu": "https://hu.wikipedia.org/wiki/Z%C3%B6ld-foki_K%C3%B6zt%C3%A1rsas%C3%A1g"
@@ -2218,8 +2218,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 5796,
-     "year": 2025,
+     "value": 3539,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2272,8 +2272,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 41783,
-     "year": 2025,
+     "value": 28130,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2326,9 +2326,9 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 35917,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 31707,
+     "year": 2024,
+     "source": "wikidata"
     },
     "lifeExpectancy": {
      "value": 80,
@@ -2359,7 +2359,7 @@
     51,
     9
    ],
-   "fame": 405,
+   "fame": 404,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Germany",
     "hu": "https://hu.wikipedia.org/wiki/N%C3%A9metorsz%C3%A1g"
@@ -2380,8 +2380,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 60496,
-     "year": 2025,
+     "value": 47395,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2434,8 +2434,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3906,
-     "year": 2025,
+     "value": 2845,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2488,8 +2488,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 76970,
-     "year": 2025,
+     "value": 60985,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2542,8 +2542,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 10989,
-     "year": 2025,
+     "value": 7828,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2596,8 +2596,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 11059,
-     "year": 2025,
+     "value": 7135,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2650,8 +2650,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 6051,
-     "year": 2025,
+     "value": 3744,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2705,8 +2705,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 7125,
-     "year": 2025,
+     "value": 5464,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2738,7 +2738,7 @@
     59,
     26
    ],
-   "fame": 354,
+   "fame": 353,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Estonia",
     "hu": "https://hu.wikipedia.org/wiki/%C3%89sztorsz%C3%A1g"
@@ -2760,8 +2760,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 34418,
-     "year": 2025,
+     "value": 23934,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2793,7 +2793,7 @@
     27,
     30
    ],
-   "fame": 392,
+   "fame": 393,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Egypt",
     "hu": "https://hu.wikipedia.org/wiki/Egyiptom"
@@ -2814,8 +2814,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3086,
-     "year": 2025,
+     "value": 3511,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2867,11 +2867,6 @@
      "year": 2011,
      "source": "worldbank"
     },
-    "gdpPerCapita": {
-     "value": 689,
-     "year": 2011,
-     "source": "worldbank"
-    },
     "lifeExpectancy": {
      "value": 68.9,
      "year": 2024,
@@ -2884,6 +2879,11 @@
     "density": {
      "value": 30.67,
      "year": 2025,
+     "source": "derived"
+    },
+    "gdpPerCapita": {
+     "value": 572,
+     "year": 2011,
      "source": "derived"
     }
    }
@@ -2901,7 +2901,7 @@
     40,
     -4
    ],
-   "fame": 397,
+   "fame": 396,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Spain",
     "hu": "https://hu.wikipedia.org/wiki/Spanyolorsz%C3%A1g"
@@ -2922,8 +2922,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 38627,
-     "year": 2025,
+     "value": 27234,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -2955,7 +2955,7 @@
     8,
     38
    ],
-   "fame": 348,
+   "fame": 349,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Ethiopia",
     "hu": "https://hu.wikipedia.org/wiki/Eti%C3%B3pia"
@@ -2976,8 +2976,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 933,
-     "year": 2025,
+     "value": 830,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3009,7 +3009,7 @@
     64,
     26
    ],
-   "fame": 403,
+   "fame": 402,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Finland",
     "hu": "https://hu.wikipedia.org/wiki/Finnorsz%C3%A1g"
@@ -3031,8 +3031,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 56149,
-     "year": 2025,
+     "value": 48829,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3085,8 +3085,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 6642,
-     "year": 2025,
+     "value": 4621,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3139,8 +3139,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 4414,
-     "year": 2025,
+     "value": 3362,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3193,8 +3193,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 48986,
-     "year": 2025,
+     "value": 39170,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3247,8 +3247,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 8263,
-     "year": 2025,
+     "value": 6606,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3280,7 +3280,7 @@
     54,
     -2
    ],
-   "fame": 396,
+   "fame": 397,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/United_Kingdom",
     "hu": "https://hu.wikipedia.org/wiki/Egyes%C3%BClt_Kir%C3%A1lys%C3%A1g"
@@ -3301,8 +3301,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 57602,
-     "year": 2025,
+     "value": 40815,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3355,8 +3355,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 12107,
-     "year": 2025,
+     "value": 8969,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3388,7 +3388,7 @@
     42,
     43.5
    ],
-   "fame": 351,
+   "fame": 350,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Georgia_(country)",
     "hu": "https://hu.wikipedia.org/wiki/Gr%C3%BAzia"
@@ -3409,8 +3409,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 9692,
-     "year": 2025,
+     "value": 4301,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3463,8 +3463,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3257,
-     "year": 2025,
+     "value": 2195,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3517,8 +3517,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 919,
-     "year": 2025,
+     "value": 720,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3546,7 +3546,7 @@
     11,
     -10
    ],
-   "fame": 301,
+   "fame": 302,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Guinea",
     "hu": "https://hu.wikipedia.org/wiki/Guinea"
@@ -3567,8 +3567,8 @@
      "source": "wikidata"
     },
     "gdpPerCapita": {
-     "value": 1877,
-     "year": 2025,
+     "value": 1054,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3621,8 +3621,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 6615,
-     "year": 2025,
+     "value": 5764,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3654,7 +3654,7 @@
     39,
     22
    ],
-   "fame": 378,
+   "fame": 377,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Greece",
     "hu": "https://hu.wikipedia.org/wiki/G%C3%B6r%C3%B6gorsz%C3%A1g"
@@ -3675,8 +3675,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 26948,
-     "year": 2025,
+     "value": 17887,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3729,8 +3729,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 6598,
-     "year": 2025,
+     "value": 4478,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3762,7 +3762,7 @@
     12,
     -15
    ],
-   "fame": 300,
+   "fame": 302,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Guinea-Bissau",
     "hu": "https://hu.wikipedia.org/wiki/Bissau-Guinea"
@@ -3783,8 +3783,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1124,
-     "year": 2025,
+     "value": 847,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3837,8 +3837,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 32414,
-     "year": 2025,
+     "value": 6776,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3891,8 +3891,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3598,
-     "year": 2025,
+     "value": 2308,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3924,7 +3924,7 @@
     45.16666666,
     15.5
    ],
-   "fame": 357,
+   "fame": 358,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Croatia",
     "hu": "https://hu.wikipedia.org/wiki/Horv%C3%A1torsz%C3%A1g"
@@ -3945,8 +3945,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 27104,
-     "year": 2025,
+     "value": 14808,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -3999,8 +3999,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 2694,
-     "year": 2025,
+     "value": 1290,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4032,7 +4032,7 @@
     47,
     20
    ],
-   "fame": 359,
+   "fame": 358,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Hungary",
     "hu": "https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1g"
@@ -4053,8 +4053,8 @@
      "source": "wikidata"
     },
     "gdpPerCapita": {
-     "value": 25907,
-     "year": 2025,
+     "value": 16387,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4107,8 +4107,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 5060,
-     "year": 2025,
+     "value": 3854,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4140,7 +4140,7 @@
     53,
     -8
    ],
-   "fame": 343,
+   "fame": 344,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Republic_of_Ireland",
     "hu": "https://hu.wikipedia.org/wiki/%C3%8Drorsz%C3%A1g"
@@ -4161,8 +4161,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 131592,
-     "year": 2025,
+     "value": 86514,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4215,8 +4215,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 60337,
-     "year": 2025,
+     "value": 44591,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4269,8 +4269,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 2702,
-     "year": 2025,
+     "value": 1907,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4323,8 +4323,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 5410,
-     "year": 2025,
+     "value": 4295,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4377,8 +4377,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3924,
-     "year": 2025,
+     "value": 3203,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4431,8 +4431,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 98323,
-     "year": 2025,
+     "value": 60128,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4464,7 +4464,7 @@
     42.83333333,
     12.83333333
    ],
-   "fame": 409,
+   "fame": 408,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Italy",
     "hu": "https://hu.wikipedia.org/wiki/Olaszorsz%C3%A1g"
@@ -4485,8 +4485,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 43309,
-     "year": 2025,
+     "value": 32091,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4539,8 +4539,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 8003,
-     "year": 2025,
+     "value": 5299,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4572,7 +4572,7 @@
     31,
     36
    ],
-   "fame": 314,
+   "fame": 316,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Jordan",
     "hu": "https://hu.wikipedia.org/wiki/Jord%C3%A1nia"
@@ -4593,8 +4593,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 5348,
-     "year": 2025,
+     "value": 4411,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4648,8 +4648,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 35951,
-     "year": 2025,
+     "value": 41099,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4702,8 +4702,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 2363,
-     "year": 2025,
+     "value": 1928,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4756,8 +4756,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3081,
-     "year": 2025,
+     "value": 1230,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4810,8 +4810,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 2872,
-     "year": 2025,
+     "value": 2082,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4864,8 +4864,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 2559,
-     "year": 2025,
+     "value": 1752,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4918,8 +4918,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 2056,
-     "year": 2025,
+     "value": 1527,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -4972,8 +4972,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 25223,
-     "year": 2025,
+     "value": 18859,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5070,8 +5070,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 36227,
-     "year": 2025,
+     "value": 33646,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5124,8 +5124,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 32312,
-     "year": 2025,
+     "value": 25236,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5178,8 +5178,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 14692,
-     "year": 2025,
+     "value": 8782,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5232,8 +5232,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 2325,
-     "year": 2025,
+     "value": 2584,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5286,8 +5286,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 4473,
-     "year": 2024,
+     "value": 5561,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5340,8 +5340,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 14746,
-     "year": 2025,
+     "value": 8537,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5373,7 +5373,7 @@
     47.26666666,
     9.53333333
    ],
-   "fame": 316,
+   "fame": 315,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Liechtenstein",
     "hu": "https://hu.wikipedia.org/wiki/Liechtenstein"
@@ -5394,8 +5394,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 220167,
-     "year": 2024,
+     "value": 164671,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5448,8 +5448,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 5002,
-     "year": 2025,
+     "value": 3848,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5502,8 +5502,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 915,
-     "year": 2025,
+     "value": 617,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5556,8 +5556,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1089,
-     "year": 2025,
+     "value": 919,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5589,7 +5589,7 @@
     56,
     24
    ],
-   "fame": 352,
+   "fame": 351,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Lithuania",
     "hu": "https://hu.wikipedia.org/wiki/Litv%C3%A1nia"
@@ -5610,8 +5610,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 32959,
-     "year": 2025,
+     "value": 20429,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5643,7 +5643,7 @@
     49.75,
     6.16666666
    ],
-   "fame": 335,
+   "fame": 334,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Luxembourg",
     "hu": "https://hu.wikipedia.org/wiki/Luxemburg"
@@ -5665,8 +5665,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 147252,
-     "year": 2025,
+     "value": 116860,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5698,7 +5698,7 @@
     57,
     25
    ],
-   "fame": 336,
+   "fame": 335,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Latvia",
     "hu": "https://hu.wikipedia.org/wiki/Lettorsz%C3%A1g"
@@ -5720,8 +5720,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 26312,
-     "year": 2025,
+     "value": 17564,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5774,8 +5774,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 6449,
-     "year": 2025,
+     "value": 6650,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5828,8 +5828,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 4672,
-     "year": 2025,
+     "value": 3268,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5861,7 +5861,7 @@
     43.73333333,
     7.4
    ],
-   "fame": 322,
+   "fame": 321,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Monaco",
     "hu": "https://hu.wikipedia.org/wiki/Monaco"
@@ -5882,8 +5882,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 288002,
-     "year": 2024,
+     "value": 176892,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5915,7 +5915,7 @@
     47,
     29
    ],
-   "fame": 331,
+   "fame": 330,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Moldova",
     "hu": "https://hu.wikipedia.org/wiki/Moldova"
@@ -5936,8 +5936,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 8622,
-     "year": 2025,
+     "value": 4376,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -5969,7 +5969,7 @@
     42.5,
     19.3
    ],
-   "fame": 323,
+   "fame": 322,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Montenegro",
     "hu": "https://hu.wikipedia.org/wiki/Montenegr%C3%B3"
@@ -5990,8 +5990,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 14817,
-     "year": 2025,
+     "value": 7555,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6044,8 +6044,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 599,
-     "year": 2025,
+     "value": 451,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6098,8 +6098,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 8489,
-     "year": 2025,
+     "value": 5662,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6152,8 +6152,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 10490,
-     "year": 2025,
+     "value": 6660,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6206,8 +6206,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1193,
-     "year": 2025,
+     "value": 953,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6260,8 +6260,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1489,
-     "year": 2025,
+     "value": 1490,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6314,8 +6314,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 7108,
-     "year": 2025,
+     "value": 4001,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6368,8 +6368,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 2198,
-     "year": 2025,
+     "value": 1796,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6401,7 +6401,7 @@
     35.83333333,
     14.58333333
    ],
-   "fame": 327,
+   "fame": 326,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Malta",
     "hu": "https://hu.wikipedia.org/wiki/M%C3%A1lta"
@@ -6422,8 +6422,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 47907,
-     "year": 2025,
+     "value": 31823,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6476,8 +6476,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 12991,
-     "year": 2025,
+     "value": 9136,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6509,7 +6509,7 @@
     3.25,
     73
    ],
-   "fame": 291,
+   "fame": 290,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Maldives",
     "hu": "https://hu.wikipedia.org/wiki/Mald%C3%ADv-szigetek"
@@ -6530,8 +6530,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 14615,
-     "year": 2025,
+     "value": 7394,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6584,8 +6584,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 672,
-     "year": 2025,
+     "value": 603,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6638,8 +6638,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 13889,
-     "year": 2025,
+     "value": 8841,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6671,7 +6671,7 @@
     2.5,
     112.5
    ],
-   "fame": 342,
+   "fame": 343,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Malaysia",
     "hu": "https://hu.wikipedia.org/wiki/Malajzia"
@@ -6692,8 +6692,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 13125,
-     "year": 2025,
+     "value": 9958,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6725,7 +6725,7 @@
     -18.25,
     35
    ],
-   "fame": 303,
+   "fame": 304,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Mozambique",
     "hu": "https://hu.wikipedia.org/wiki/Mozambik"
@@ -6746,8 +6746,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 627,
-     "year": 2025,
+     "value": 462,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6800,8 +6800,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 4876,
-     "year": 2025,
+     "value": 3879,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6854,8 +6854,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 775,
-     "year": 2025,
+     "value": 575,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6908,8 +6908,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1224,
-     "year": 2025,
+     "value": 2797,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6962,8 +6962,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3173,
-     "year": 2025,
+     "value": 1938,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -6985,7 +6985,7 @@
   {
    "code": "NL",
    "iso3": "NLD",
-   "qid": "Q29999",
+   "qid": "Q55",
    "name": {
     "en": "Netherlands",
     "hu": "Hollandia"
@@ -6995,10 +6995,10 @@
     52.5,
     5.75
    ],
-   "fame": 107,
+   "fame": 375,
    "wiki": {
-    "en": "https://en.wikipedia.org/wiki/Kingdom_of_the_Netherlands",
-    "hu": "https://hu.wikipedia.org/wiki/Holland_Kir%C3%A1lys%C3%A1g"
+    "en": "https://en.wikipedia.org/wiki/Netherlands",
+    "hu": "https://hu.wikipedia.org/wiki/Hollandia"
    },
    "stats": {
     "population": {
@@ -7007,7 +7007,7 @@
      "source": "worldbank"
     },
     "area": {
-     "value": 42201,
+     "value": 37378,
      "source": "wikidata"
     },
     "gdp": {
@@ -7016,8 +7016,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 73684,
-     "year": 2025,
+     "value": 53468,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7030,7 +7030,7 @@
      "source": "wikidata"
     },
     "density": {
-     "value": 429,
+     "value": 484,
      "year": 2025,
      "source": "derived"
     }
@@ -7071,8 +7071,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 94594,
-     "year": 2025,
+     "value": 71058,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7125,8 +7125,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1536,
-     "year": 2025,
+     "value": 1154,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7179,8 +7179,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 14640,
-     "year": 2025,
+     "value": 10709,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7212,7 +7212,7 @@
     -41,
     174
    ],
-   "fame": 353,
+   "fame": 354,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/New_Zealand",
     "hu": "https://hu.wikipedia.org/wiki/%C3%9Aj-Z%C3%A9land"
@@ -7233,8 +7233,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 49591,
-     "year": 2025,
+     "value": 42055,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7287,8 +7287,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 19947,
-     "year": 2025,
+     "value": 16785,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7341,8 +7341,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 19790,
-     "year": 2025,
+     "value": 13291,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7395,8 +7395,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 9684,
-     "year": 2025,
+     "value": 6133,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7449,9 +7449,9 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3020,
-     "year": 2025,
-     "source": "worldbank"
+     "value": 2757,
+     "year": 2020,
+     "source": "wikidata"
     },
     "lifeExpectancy": {
      "value": 66.3,
@@ -7503,8 +7503,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 4171,
-     "year": 2025,
+     "value": 3228,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7536,7 +7536,7 @@
     30,
     70
    ],
-   "fame": 357,
+   "fame": 358,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Pakistan",
     "hu": "https://hu.wikipedia.org/wiki/Pakiszt%C3%A1n"
@@ -7545,7 +7545,7 @@
     "population": {
      "value": 255219554,
      "year": 2025,
-     "source": "worldbank"
+     "source": "wikidata"
     },
     "area": {
      "value": 881913,
@@ -7557,8 +7557,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1596,
-     "year": 2025,
+     "value": 1278,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7611,8 +7611,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 28420,
-     "year": 2025,
+     "value": 16151,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7644,7 +7644,7 @@
     31.9,
     35.2
    ],
-   "fame": 226,
+   "fame": 227,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Palestine",
     "hu": "https://hu.wikipedia.org/wiki/Palesztina"
@@ -7665,8 +7665,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3171,
-     "year": 2025,
+     "value": 3234,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7698,7 +7698,7 @@
     39.5,
     -8
    ],
-   "fame": 373,
+   "fame": 372,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Portugal",
     "hu": "https://hu.wikipedia.org/wiki/Portug%C3%A1lia"
@@ -7720,8 +7720,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 32082,
-     "year": 2025,
+     "value": 22299,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7774,8 +7774,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 19532,
-     "year": 2025,
+     "value": 14556,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7828,8 +7828,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 7027,
-     "year": 2025,
+     "value": 5365,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7882,8 +7882,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 72525,
-     "year": 2025,
+     "value": 51684,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7915,7 +7915,7 @@
     46,
     25
    ],
-   "fame": 349,
+   "fame": 348,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Romania",
     "hu": "https://hu.wikipedia.org/wiki/Rom%C3%A1nia"
@@ -7936,8 +7936,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 22538,
-     "year": 2025,
+     "value": 13009,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -7969,7 +7969,7 @@
     44,
     21
    ],
-   "fame": 352,
+   "fame": 351,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Serbia",
     "hu": "https://hu.wikipedia.org/wiki/Szerbia"
@@ -7990,8 +7990,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 15262,
-     "year": 2025,
+     "value": 8099,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8045,8 +8045,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 17547,
-     "year": 2025,
+     "value": 10108,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8078,7 +8078,7 @@
     -2,
     30
    ],
-   "fame": 303,
+   "fame": 304,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Rwanda",
     "hu": "https://hu.wikipedia.org/wiki/Ruanda"
@@ -8099,8 +8099,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1124,
-     "year": 2025,
+     "value": 803,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8153,8 +8153,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 34537,
-     "year": 2025,
+     "value": 24339,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8207,8 +8207,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 2086,
-     "year": 2025,
+     "value": 2063,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8261,8 +8261,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 19449,
-     "year": 2025,
+     "value": 14041,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8315,8 +8315,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1165,
-     "year": 2025,
+     "value": 578,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8348,7 +8348,7 @@
     62,
     15
    ],
-   "fame": 370,
+   "fame": 369,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Sweden",
     "hu": "https://hu.wikipedia.org/wiki/Sv%C3%A9dorsz%C3%A1g"
@@ -8370,8 +8370,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 63133,
-     "year": 2025,
+     "value": 52569,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8424,8 +8424,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 98814,
-     "year": 2025,
+     "value": 61773,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8457,7 +8457,7 @@
     46.11666666,
     14.81666666
    ],
-   "fame": 332,
+   "fame": 331,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Slovenia",
     "hu": "https://hu.wikipedia.org/wiki/Szlov%C3%A9nia"
@@ -8478,8 +8478,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 37376,
-     "year": 2025,
+     "value": 25392,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8511,7 +8511,7 @@
     48.66666666,
     19.5
    ],
-   "fame": 341,
+   "fame": 340,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Slovakia",
     "hu": "https://hu.wikipedia.org/wiki/Szlov%C3%A1kia"
@@ -8533,8 +8533,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 28544,
-     "year": 2025,
+     "value": 19735,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8587,8 +8587,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 846,
-     "year": 2025,
+     "value": 845,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8620,7 +8620,7 @@
     43.76666666,
     12.41666666
    ],
-   "fame": 314,
+   "fame": 313,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/San_Marino",
     "hu": "https://hu.wikipedia.org/wiki/San_Marino"
@@ -8641,8 +8641,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 59871,
-     "year": 2023,
+     "value": 44427,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8695,8 +8695,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1955,
-     "year": 2025,
+     "value": 1461,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8749,8 +8749,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 661,
-     "year": 2025,
+     "value": 518,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8803,8 +8803,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 7070,
-     "year": 2025,
+     "value": 4755,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8856,11 +8856,6 @@
      "year": 2015,
      "source": "worldbank"
     },
-    "gdpPerCapita": {
-     "value": 1080,
-     "year": 2015,
-     "source": "worldbank"
-    },
     "lifeExpectancy": {
      "value": 57.7,
      "year": 2024,
@@ -8873,6 +8868,11 @@
     "density": {
      "value": 18.92,
      "year": 2025,
+     "source": "derived"
+    },
+    "gdpPerCapita": {
+     "value": 984,
+     "year": 2015,
      "source": "derived"
     }
    }
@@ -8890,7 +8890,7 @@
     1,
     7
    ],
-   "fame": 274,
+   "fame": 275,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
     "hu": "https://hu.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_%C3%A9s_Pr%C3%ADncipe"
@@ -8911,8 +8911,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 4084,
-     "year": 2025,
+     "value": 2167,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -8965,8 +8965,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 5767,
-     "year": 2025,
+     "value": 3997,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9019,8 +9019,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1057,
-     "year": 2022,
+     "value": 594,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9073,8 +9073,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 4108,
-     "year": 2025,
+     "value": 3467,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9127,8 +9127,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1022,
-     "year": 2025,
+     "value": 867,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9181,8 +9181,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1384,
-     "year": 2025,
+     "value": 961,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9235,8 +9235,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 8057,
-     "year": 2025,
+     "value": 6983,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9289,8 +9289,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1637,
-     "year": 2025,
+     "value": 834,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9343,8 +9343,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1341,
-     "year": 2025,
+     "value": 1631,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9397,8 +9397,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 6540,
-     "year": 2025,
+     "value": 3935,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9451,8 +9451,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 4657,
-     "year": 2025,
+     "value": 3549,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9505,8 +9505,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 6547,
-     "year": 2025,
+     "value": 4792,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9559,8 +9559,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 18599,
-     "year": 2025,
+     "value": 8798,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9613,8 +9613,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 18967,
-     "year": 2025,
+     "value": 15284,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9667,8 +9667,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 6041,
-     "year": 2025,
+     "value": 5030,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9700,7 +9700,7 @@
     23.5,
     121
    ],
-   "fame": 316,
+   "fame": 317,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Taiwan",
     "hu": "https://hu.wikipedia.org/wiki/K%C3%ADnai_K%C3%B6zt%C3%A1rsas%C3%A1g"
@@ -9765,8 +9765,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1319,
-     "year": 2025,
+     "value": 1117,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9798,7 +9798,7 @@
     49,
     32
    ],
-   "fame": 390,
+   "fame": 389,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Ukraine",
     "hu": "https://hu.wikipedia.org/wiki/Ukrajna"
@@ -9819,8 +9819,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 5866,
-     "year": 2025,
+     "value": 3710,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9873,8 +9873,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1206,
-     "year": 2025,
+     "value": 846,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9927,8 +9927,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 90027,
-     "year": 2025,
+     "value": 64465,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -9981,8 +9981,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 25216,
-     "year": 2025,
+     "value": 15758,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -10035,8 +10035,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3968,
-     "year": 2025,
+     "value": 2088,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -10068,7 +10068,7 @@
     41.9,
     12.45
    ],
-   "fame": 344,
+   "fame": 345,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Vatican_City",
     "hu": "https://hu.wikipedia.org/wiki/Vatik%C3%A1n"
@@ -10128,8 +10128,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 12562,
-     "year": 2025,
+     "value": 8351,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -10138,7 +10138,7 @@
      "source": "worldbank"
     },
     "highestPoint": {
-     "value": 1220,
+     "value": 1235,
      "source": "wikidata"
     },
     "density": {
@@ -10182,8 +10182,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3495,
-     "year": 2025,
+     "value": 1506,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -10236,8 +10236,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 5066,
-     "year": 2025,
+     "value": 3534,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -10290,8 +10290,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 4039,
-     "year": 2025,
+     "value": 3404,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -10344,8 +10344,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 5873,
-     "year": 2025,
+     "value": 4100,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -10398,8 +10398,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 7899,
-     "year": 2025,
+     "value": 4321,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -10431,7 +10431,7 @@
     15,
     48
    ],
-   "fame": 318,
+   "fame": 319,
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Yemen",
     "hu": "https://hu.wikipedia.org/wiki/Jemen"
@@ -10451,11 +10451,6 @@
      "year": 2018,
      "source": "worldbank"
     },
-    "gdpPerCapita": {
-     "value": 634,
-     "year": 2018,
-     "source": "worldbank"
-    },
     "lifeExpectancy": {
      "value": 69.4,
      "year": 2024,
@@ -10468,6 +10463,11 @@
     "density": {
      "value": 91.71,
      "year": 2025,
+     "source": "derived"
+    },
+    "gdpPerCapita": {
+     "value": 517,
+     "year": 2018,
      "source": "derived"
     }
    }
@@ -10506,8 +10506,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 6598,
-     "year": 2025,
+     "value": 5581,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -10561,8 +10561,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 1318,
-     "year": 2025,
+     "value": 952,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
@@ -10615,8 +10615,8 @@
      "source": "worldbank"
     },
     "gdpPerCapita": {
-     "value": 3021,
-     "year": 2025,
+     "value": 2060,
+     "year": 2020,
      "source": "worldbank"
     },
     "lifeExpectancy": {
